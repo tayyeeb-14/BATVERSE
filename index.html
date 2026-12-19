@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BATVERSE | Gear Up and Play Better</title>
+  <meta name="description" content="Discover cricket bats and customized cricket jerseys at BATVERSE.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container navbar">
+
+    <!-- LOGO -->
+    <a href="#home" class="brand">
+      <img
+        src="./images/logo.png"
+        alt="BATVERSE Logo"
+        class="logo"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      >
+
+      <span class="logo-fallback">
+        <span class="logo-symbol">BV</span>
+      </span>
+
+      <span class="brand-name">BAT<span>VERSE</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#products" class="nav-button">Explore Collection</a>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-content">
+
+    <span class="eyebrow">WELCOME TO BATVERSE</span>
+
+    <h1>
+      GEAR UP.<br>
+      <span>PLAY BETTER.</span>
+    </h1>
+
+    <p>
+      Your game deserves better gear. Explore cricket bats
+      and customized jerseys made for players who love cricket.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#products" class="btn btn-gold">Explore Collection</a>
+      <a href="#contact" class="btn btn-outline">Contact Us</a>
+    </div>
+
+    <div class="hero-bottom">
+      <span>CRICKET IS MORE THAN A GAME.</span>
+      <span>IT'S A PASSION.</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- INTRO -->
+<section class="intro section-padding">
+  <div class="container intro-content">
+
+    <span class="section-label">THE BATVERSE EXPERIENCE</span>
+
+    <h2>
+      BUILT FOR THE GAME.<br>
+      <span>MADE FOR PLAYERS.</span>
+    </h2>
+
+    <p>
+      BATVERSE brings together cricket essentials for players
+      and teams. Discover cricket bats and jerseys that match
+      your passion for cricket.
+    </p>
+
+  </div>
+</section>
+
+
+<!-- PRODUCTS -->
+<section class="products section-padding" id="products">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="section-label">OUR COLLECTION</span>
+        <h2>EXPLORE OUR <span>PRODUCTS</span></h2>
+      </div>
+      <p>Find the gear that matches your game.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="./images/jersey.jpg" alt="Customized Cricket Jersey">
+          <span class="product-tag">CUSTOMIZED</span>
+        </div>
+
+        <div class="product-info">
+          <span class="product-category">CRICKET APPAREL</span>
+          <h3>Customized Cricket Jersey</h3>
+          <p>Personalized jerseys for players and cricket teams.</p>
+
+          <div class="product-bottom">
+            <strong>₹599 onwards</strong>
+            <button onclick="enquireProduct('Customized Cricket Jersey')">
+              Enquire →
+            </button>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="./images/team-jersey.jpg" alt="Team Cricket Jersey">
+          <span class="product-tag">TEAM COLLECTION</span>
+        </div>
+
+        <div class="product-info">
+          <span class="product-category">CRICKET APPAREL</span>
+          <h3>Team Cricket Jersey</h3>
+          <p>Matching cricket jerseys for your entire team.</p>
+
+          <div class="product-bottom">
+            <strong>₹799 onwards</strong>
+            <button onclick="enquireProduct('Team Cricket Jersey')">
+              Enquire →
+            </button>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="./images/kashmir-bat.jpg" alt="Kashmir Willow Cricket Bat">
+          <span class="product-tag">WILLOW COLLECTION</span>
+        </div>
+
+        <div class="product-info">
+          <span class="product-category">CRICKET BATS</span>
+          <h3>Kashmir Willow Bat</h3>
+          <p>Explore our Kashmir Willow cricket bat collection.</p>
+
+          <div class="product-bottom">
+            <strong>₹1,499 onwards</strong>
+            <button onclick="enquireProduct('Kashmir Willow Cricket Bat')">
+              Enquire →
+            </button>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="./images/english-bat.jpg" alt="English Willow Cricket Bat">
+          <span class="product-tag">PREMIUM</span>
+        </div>
+
+        <div class="product-info">
+          <span class="product-category">CRICKET BATS</span>
+          <h3>English Willow Bat</h3>
+          <p>Discover our premium English Willow collection.</p>
+
+          <div class="product-bottom">
+            <strong>Price on request</strong>
+            <button onclick="enquireProduct('English Willow Cricket Bat')">
+              Enquire →
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- WHY BATVERSE -->
+<section class="why section-padding">
+  <div class="container why-content">
+
+    <div>
+      <span class="section-label">WHY BATVERSE</span>
+      <h2>YOUR GAME.<br><span>YOUR IDENTITY.</span></h2>
+    </div>
+
+    <div class="why-points">
+
+      <div class="why-item">
+        <span>01</span>
+        <div>
+          <h3>Cricket Focused</h3>
+          <p>Products selected for cricket lovers and players.</p>
+        </div>
+      </div>
+
+      <div class="why-item">
+        <span>02</span>
+        <div>
+          <h3>Customized Jerseys</h3>
+          <p>Explore personalized apparel for your team.</p>
+        </div>
+      </div>
+
+      <div class="why-item">
+        <span>03</span>
+        <div>
+          <h3>Easy Enquiry</h3>
+          <p>Contact us directly for product details and orders.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section class="about section-padding" id="about">
+  <div class="container about-content">
+
+    <div class="about-logo">
+      <img
+        src="./images/logo.png"
+        alt="BATVERSE Brand Logo"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+      >
+      <span class="about-logo-fallback">BV</span>
+      <small>BATVERSE</small>
+    </div>
+
+    <div class="about-text">
+      <span class="section-label">ABOUT BATVERSE</span>
+
+      <h2>MORE THAN GEAR.<br><span>IT'S A CRICKET CULTURE.</span></h2>
+
+      <p>
+        BATVERSE is a cricket-focused brand from Assam, India.
+        Our goal is to bring cricket bats and customized jerseys
+        closer to players and cricket communities.
+      </p>
+
+      <p>
+        We believe every player deserves to play with confidence
+        and express their own identity.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact section-padding" id="contact">
+  <div class="container contact-content">
+
+    <span class="section-label">LET'S CONNECT</span>
+
+    <h2>READY TO <span>GEAR UP?</span></h2>
+
+    <p>
+      Interested in our products or want a customized jersey?
+      Get in touch with BATVERSE.
+    </p>
+
+    <a href="#" class="btn btn-gold" id="contactWhatsapp">
+      Enquire on WhatsApp →
+    </a>
+
+    <small>Assam, India</small>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-content">
+
+    <a href="#home" class="brand footer-brand">
+      BAT<span>VERSE</span>
+    </a>
+
+    <p>GEAR UP AND PLAY BETTER.</p>
+
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <span class="copyright">
+      © <span id="year"></span> BATVERSE. All rights reserved.
+    </span>
+
+  </div>
+</footer>
+
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="#" class="whatsapp-float" id="floatingWhatsapp" aria-label="WhatsApp">
+  WA
+</a>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
